@@ -37,8 +37,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-white transition-colors">
-                  Services
+                <Link href="/products" className="hover:text-white transition-colors">
+                  Products
                 </Link>
               </li>
               <li>
@@ -50,7 +50,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-lg font-semibold mb-4">Services</h4>
+            <h4 className="text-lg font-semibold mb-4">Products</h4>
             <ul className="space-y-2 text-gray-400">
               <li>Wooden Floorings</li>
               <li>Vinyl Floorings</li>

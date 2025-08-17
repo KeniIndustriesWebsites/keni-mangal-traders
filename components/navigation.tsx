@@ -20,7 +20,7 @@ export default function Navigation() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/services", label: "Products" },
+    { href: "/products", label: "Products" }, // Updated href from /services to /products
     { href: "/contact", label: "Contact" },
   ]
 
@@ -41,7 +41,6 @@ export default function Navigation() {
               className="h-12 w-auto object-contain"
               priority
             />
-
           </Link>
 
           {/* Desktop Menu */}
