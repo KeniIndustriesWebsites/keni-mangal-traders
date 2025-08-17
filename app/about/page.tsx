@@ -62,10 +62,6 @@ export default function AboutPage() {
                 ownerAnimation.isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"
               }`}
             >
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                Meet Our <span className="text-blue-600">Proprietor</span>
-              </h2>
-              <h3 className="text-2xl font-semibold text-red-600 mb-4">Mangal Singh</h3>
               <p className="text-lg text-gray-600 mb-6">
                 With over a decade of experience in the flooring and interior industry, Mangal Singh founded M/s Mangal
                 Trading with a vision to provide premium quality products and exceptional service to customers across

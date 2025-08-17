@@ -78,11 +78,8 @@ export default function HomePage() {
                 Mangal Trading
               </span>
             </h1>
-            <p className="text-xl md:text-2xl text-gray-600 mb-4 max-w-3xl mx-auto">
-              Trader and Supplier: Various Floor & Wall Coverings
-            </p>
             <p className="text-lg text-gray-500 mb-8 max-w-2xl mx-auto">
-              Manufacturing & Trading of Premium Flooring Solutions, Blinds, Awnings, and Interior Products
+              Trading of Premium Flooring Solutions, Blinds, Awnings, and Interior Products
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/services">
