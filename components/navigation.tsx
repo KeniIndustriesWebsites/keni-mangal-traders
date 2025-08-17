@@ -20,7 +20,7 @@ export default function Navigation() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/services", label: "Services" },
+    { href: "/services", label: "Products" },
     { href: "/contact", label: "Contact" },
   ]
 
@@ -41,9 +41,7 @@ export default function Navigation() {
               className="h-12 w-auto object-contain"
               priority
             />
-            <div className="hidden sm:block">
-              <p className="text-sm text-gray-600 font-medium">Floor & Wall Coverings</p>
-            </div>
+
           </Link>
 
           {/* Desktop Menu */}

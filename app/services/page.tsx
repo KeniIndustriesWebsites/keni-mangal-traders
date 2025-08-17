@@ -60,7 +60,6 @@ export default function ServicesPage() {
 
   const additionalServices = [
     "Free site consultation and measurement",
-    "3D design visualization",
     "Material sourcing and procurement",
     "Project management and coordination",
     "Post-installation maintenance",
@@ -106,10 +105,10 @@ export default function ServicesPage() {
               heroAnimation.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <Badge className="mb-4 bg-gradient-to-r from-red-500 to-blue-600 text-white">Our Services</Badge>
+            <Badge className="mb-4 bg-gradient-to-r from-red-500 to-blue-600 text-white">Our Products</Badge>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
               Professional <span className="text-red-600">Flooring</span> &{" "}
-              <span className="text-blue-600">Interior</span> Services
+              <span className="text-blue-600">Interior</span> Products
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Comprehensive solutions for all your flooring and interior needs with expert installation and premium
@@ -129,9 +128,9 @@ export default function ServicesPage() {
             }`}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Our <span className="text-red-600">Specialties</span>
+              Our <span className="text-red-600">Products</span>
             </h2>
-            <p className="text-lg text-gray-600">Expert services tailored to your specific requirements</p>
+            <p className="text-lg text-gray-600">Products tailored to your specific requirements</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

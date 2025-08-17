@@ -91,18 +91,7 @@ export default function AboutPage() {
                 </div>
               </div>
             </div>
-            <div
-              className={`transition-all duration-800 ease-out ${
-                ownerAnimation.isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"
-              }`}
-              style={{ transitionDelay: "200ms" }}
-            >
-              <img
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250817-WA0012.jpg-HId8AT2ddbXFAoRPIJLoJrrbmrMK63.jpeg"
-                alt="Mangal Trading Business Card"
-                className="w-full rounded-lg shadow-2xl"
-              />
-            </div>
+          
           </div>
         </div>
       </section>
