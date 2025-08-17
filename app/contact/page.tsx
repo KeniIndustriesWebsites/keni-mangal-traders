@@ -181,16 +181,25 @@ export default function ContactPage() {
                   <h3 className="text-xl font-semibold mb-4">Need Immediate Assistance?</h3>
                   <p className="mb-4">Call us now for urgent requirements or emergency services</p>
                   <div className="space-y-2">
-                    <Button variant="secondary" className="w-full bg-white text-red-600 hover:bg-gray-100">
-                      <Phone className="h-4 w-4 mr-2" />
-                      Call: +91-8295854053
+                    <Button variant="secondary" className="w-full bg-white text-red-600 hover:bg-gray-100" asChild>
+                      <a href="tel:+918295854053">
+                        <Phone className="h-4 w-4 mr-2" />
+                        Call: +91-8295854053
+                      </a>
                     </Button>
                     <Button
                       variant="outline"
                       className="w-full border-white text-white hover:bg-white hover:text-red-600 bg-transparent"
+                      asChild
                     >
-                      <MessageCircle className="h-4 w-4 mr-2" />
-                      WhatsApp Chat
+                      <a
+                        href="https://wa.me/918295854053?text=Hello%20Mangal%20Trading,%20I%20would%20like%20to%20inquire%20about%20your%20services"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <MessageCircle className="h-4 w-4 mr-2" />
+                        WhatsApp Chat
+                      </a>
                     </Button>
                   </div>
                 </CardContent>

@@ -36,11 +36,14 @@ export default function Navigation() {
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202025-08-17%20at%2015.01.10-yQtEPhGZdXrGEQFf1x79HwgPKUOMA7.jpeg"
               alt="Mangal Trading Logo"
-              width={120}
-              height={40}
-              className="h-10 w-auto object-contain"
+              width={140}
+              height={45}
+              className="h-12 w-auto object-contain"
               priority
             />
+            <div className="hidden sm:block">
+              <p className="text-sm text-gray-600 font-medium">Floor & Wall Coverings</p>
+            </div>
           </Link>
 
           {/* Desktop Menu */}
