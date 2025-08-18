@@ -184,7 +184,7 @@ export default function HomePage() {
                     <div className="text-4xl mb-4">{service.emoji}</div>
                     <h3 className="text-xl font-semibold text-gray-900 mb-3">{service.title}</h3>
                     <p className="text-gray-600 mb-4">{service.desc}</p>
-                    <Link href="/services" className="text-red-600 hover:text-red-700 font-medium">
+                    <Link href="/products" className="text-red-600 hover:text-red-700 font-medium">
                       Learn More →
                     </Link>
                   </CardContent>
@@ -199,7 +199,7 @@ export default function HomePage() {
             }`}
             style={{ transitionDelay: "600ms" }}
           >
-            <Link href="/services">
+            <Link href="/products">
               <Button
                 size="lg"
                 variant="outline"
