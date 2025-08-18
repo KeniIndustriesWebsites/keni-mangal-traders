@@ -82,12 +82,12 @@ export default function HomePage() {
               Trading of Premium Flooring Solutions, Blinds, Awnings, and Interior Products
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/services">
+              <Link href="/products">
                 <Button
                   size="lg"
                   className="bg-gradient-to-r from-red-500 to-blue-600 hover:from-red-600 hover:to-blue-700"
                 >
-                  Explore Services <ArrowRight className="ml-2 h-4 w-4" />
+                  Explore Products <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
               <Link href="/contact">
