@@ -205,7 +205,7 @@ export default function HomePage() {
                 variant="outline"
                 className="border-blue-500 text-blue-600 hover:bg-blue-50 bg-transparent"
               >
-                View All Services
+                View All Products
               </Button>
             </Link>
           </div>
